@@ -6,9 +6,9 @@
 [![Live app](https://img.shields.io/badge/live-alveryn.com-0f172a?style=flat-square)](https://alveryn.com)
 [![API health](https://img.shields.io/badge/api-api.alveryn.com-0f172a?style=flat-square)](https://api.alveryn.com/actuator/health)
 
-Alveryn is a privacy-minded work, activity, and earnings tracker for people who need a precise view of hours, unit-based work, projects, rates, absences, rest days, payroll periods, and gross earnings.
+Alveryn is a software product founded and built by Eusebiu Jacot. Its focus is helping businesses plan team work, coordinate people, and connect schedules, hours, and day-to-day operations.
 
-The product combines a mobile-first PWA, a Spring Boot API, and PostgreSQL. Production infrastructure is defined for Render.
+This repository contains an earlier Alveryn application for tracking working hours, completed work, rates, absences, and estimated earnings. It combines a mobile-first PWA, a Spring Boot API, and PostgreSQL; production infrastructure is defined for Render.
 
 ## Product
 
@@ -32,6 +32,8 @@ The product combines a mobile-first PWA, a Spring Boot API, and PostgreSQL. Prod
 ## Links
 
 - Production app: <https://alveryn.com>
+- Founder profile: <https://alveryn.com/eusebiu-jacot/>
+- Eusebiu Jacot on LinkedIn: <https://de.linkedin.com/in/eusebiu-jacot>
 - Production API health: <https://api.alveryn.com/actuator/health>
 - Deployment notes: [docs/deployment.md](docs/deployment.md)
 - Architecture notes: [docs/architecture.md](docs/architecture.md)
